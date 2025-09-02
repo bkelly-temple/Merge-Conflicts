@@ -1,5 +1,5 @@
 Welcome to shopeasy.
-cart totals are shown in cents
+cart totals are shown in cents and displayed as $x.xx
 discounts apply before tax
 shipping cost is $5 flat
 promo codes are case-sensitive
