@@ -1,0 +1,6 @@
+Welcome to shopeasy.
+cart totals are shown in cents
+discounts apply before tax
+shipping cost is $5 flat
+promo codes are case-sensitive
+thank you for shopping 
